@@ -1,9 +1,9 @@
-# Supporting information: rectangular collocation with exact Cartesian kinetic energy operator for nuclear few-body problems
+# Supporting information: Rectangular collocation with exact Cartesian kinetic energy operator: a promising approach for nuclear few-body problems
 
 Code and data that support the results reported in
 
 S. Manzhos, X.-H. Wu, *Rectangular collocation with exact Cartesian kinetic energy operator: a promising approach for nuclear
-few-body problems* (manuscript in preparation; citation to be added).
+few-body problems*.
 
 The repository contains only what is needed to reproduce the reported tables, figures and numbers. It also includes the Claude Skill
 mentioned in the manuscript. Each script starts with a docstring stating what it computes, its inputs and outputs, and its usage.
