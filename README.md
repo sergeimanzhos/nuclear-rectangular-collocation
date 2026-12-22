@@ -99,6 +99,12 @@ HE4_PROCS=36 python he4_swave.py --set ../he4/cdv_c75_V1e4w_final.json --tag c75
 
 Large intermediate arrays (R and K factors, collocation-point files) are not stored; the scripts regenerate them.
 
-## License
+## License and citation
 
-To be decided.
+- **Code** (all Python scripts, in `code/` and `skill/`): MIT License, see [LICENSE](LICENSE).
+- **Data, figures and text** (`triton/`, `he4/`, `figures/`, this README and the `.md` files in `skill/`): Creative Commons
+  Attribution 4.0 International (CC BY 4.0), see [LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt).
+
+The Argonne routine `av18pot.f` (R. B. Wiringa), used by `av18.py`, is not included and is not covered by these licenses.
+
+If you use this code or data, please cite the paper given at the top of this page.
